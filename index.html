@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Shop • Fresh Brews & Good Vibes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="header">
+    <div class="container">
+      <nav>
+        <div class="logo">Coffee<span>Shop</span></div>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#welcome" class="smooth-scroll">Welcome</a></li>
+          <li><a href="#weoffer" class="smooth-scroll">We offer</a></li>
+          <li><a href="#ourshop" class="smooth-scroll">Our Shop</a></li>
+          <li><a href="#specials" class="smooth-scroll">Specials</a></li>
+          <li><a href="#chefteam" class="smooth-scroll">Chef Team</a></li>
+          <li><a href="#getintouch" class="smooth-scroll">Get in Touch</a></li>
+        </ul>
+
+        <div class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section id="welcome" class="hero">
+    <div class="content">
+      <h1 id="cof">Coffee - Makes you Love</h1>
+      <p>A Lot Can Happen Over Coffee, Its Awesome!!!</p>
+      <a href="#specials" class="btn smooth-scroll">Today's Specials</a>
+    </div>
+  </section>
+
+  <section id="weoffer" class="services-section">
+    <div class="container">
+      <h2 class="section-title">What We Offer</h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <div class="icon"><i class="fas fa-coffee"></i></div>
+          <h3>COFFEE</h3>
+          <p>Erat imperdiet dissentias ea usu, alia aliquid corrumpit ea qui. Eu vim oratio conclusionemque, vel at errem nominavi delicatissimi.</p>
+        </div>
+        <div class="service-item">
+          <div class="icon"><i class="fas fa-mug-hot"></i></div>
+          <h3>TEA</h3>
+          <p>Erat imperdiet dissentias ea usu, alia aliquid corrumpit ea qui. Eu vim oratio conclusionemque, vel at errem nominavi delicatissimi.</p>
+        </div>
+        <div class="service-item">
+          <div class="icon"><i class="fas fa-birthday-cake"></i></div>
+          <h3>CAKES</h3>
+          <p>Erat imperdiet dissentias ea usu, alia aliquid corrumpit ea qui. Eu vim oratio conclusionemque, vel at errem nominavi delicatissimi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo-banner">
+    <div class="container">
+      <div class="banner-content">
+        <div class="banner-text">
+          <p>Erat imperdiet dissentias ea usu, alia aliquid corrumpit ea qui!<br>erant bonorum albucius et per, ei sapientem accommodare est. Saepe dolorum constituam ei!!</p>
+        </div>
+        <div class="banner-action">
+          <a href="#" class="btn reservation-btn">RESERVATION</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ourshop" class="about">
+    <div class="container">
+      <h2 class="section-title">Our Shop</h2>
+      <div class="grid">
+        <div>
+          <img src="images/about1.jpg" alt="Cozy coffee shop interior">
+        </div>
+        <div>
+          <h3>Who we are</h3>
+          <p>We started with one simple belief: great coffee brings people together. Every bean we roast, every cup we pour is made with care and passion. Whether you're here for a quick espresso or a long afternoon with friends, we want you to feel at home.</p>
+
+          <h3 style="margin-top:2rem;">Why choose us</h3>
+          <ul style="list-style:none; padding-left:0; margin-top:1rem;">
+            <li><i class="fas fa-check" style="color:var(--color-secondary); margin-right:0.8rem;"></i>Ethically sourced beans from small farms</li>
+            <li><i class="fas fa-check" style="color:var(--color-secondary); margin-right:0.8rem;"></i>Handcrafted drinks by passionate baristas</li>
+            <li><i class="fas fa-check" style="color:var(--color-secondary); margin-right:0.8rem;"></i>Cozy atmosphere & free Wi-Fi</li>
+            <li><i class="fas fa-check" style="color:var(--color-secondary); margin-right:0.8rem;"></i>Fresh homemade pastries daily</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="specials" class="menu-section">
+    <div class="container">
+      <h2 class="section-title">Specials</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <img src="images/folio01-preview.jpg" alt="Latte">
+          <div class="menu-info">
+            <h3>Classic Latte</h3>
+            <p>Espresso with steamed milk and light foam</p>
+            <div class="price">$4.50</div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <img src="images/folio01.jpg" alt="Cappuccino">
+          <div class="menu-info">
+            <h3>Cappuccino</h3>
+            <p>Equal parts espresso, milk, and foam</p>
+            <div class="price">$4.20</div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <img src="images/folio03.jpg" alt="Espresso">
+          <div class="menu-info">
+            <h3>Single Origin Espresso</h3>
+            <p>Rich, bold shot from our weekly rotation</p>
+            <div class="price">$3.50</div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <img src="images/folio05.jpg" alt="Mocha">
+          <div class="menu-info">
+            <h3>Mocha</h3>
+            <p>Espresso, chocolate, steamed milk, whipped cream</p>
+            <div class="price">$5.20</div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1558312657-b2dead03d494?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Croissant">
+          <div class="menu-info">
+            <h3>Butter Croissant</h3>
+            <p>Freshly baked every morning</p>
+            <div class="price">$3.80</div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <img src="images/folio06.jpg" alt="Cheesecake">
+          <div class="menu-info">
+            <h3>Classic Cheesecake</h3>
+            <p>Creamy New York style slice</p>
+            <div class="price">$6.00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chefteam" class="chef-team-section">
+    <div class="container">
+      <h2 class="section-title">Meet Our Chef</h2>
+      <div class="underline"></div>
+      <p class="team-description">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aut eaque, laboriosam veritatis, quos non quis ad 
+        perspiciatis, totam corporis ea, alias ut unde.
+      </p>
+      <div class="team-grid">
+        <div class="team-member">
+          <div class="member-photo">
+            <img src="https://thumbs.dreamstime.com/b/portrait-female-baker-uniform-holding-egg-whisk-white-418117460.jpg" alt="Rennyl">
+          </div>
+          <h3>Rennyl</h3>
+          <p>Consectetuer eu nam. Saepe legendos vulputate eu quo, id mea comprehensam signifer.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <!-- other team members remain the same -->
+        <div class="team-member">
+          <div class="member-photo">
+            <img src="https://thumbs.dreamstime.com/b/chef-cooking-kitchen-front-view-caucasian-man-wearing-clothing-cutting-vegetables-smiling-44454830.jpg" alt="Kristean">
+          </div>
+          <h3>Kristean</h3>
+          <p>Consectetuer eu nam. Saepe legendos vulputate eu quo, id mea comprehensam signifer.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="team-member">
+          <div class="member-photo">
+            <img src="https://thumbs.dreamstime.com/b/female-chef-kitchen-portrait-smiling-hands-crossed-33838375.jpg" alt="Angilica">
+          </div>
+          <h3>Angilica</h3>
+          <p>Consectetuer eu nam. Saepe legendos vulputate eu quo, id mea comprehensam signifer.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="team-member">
+          <div class="member-photo">
+            <img src="https://loregroup.com/media/h2kgkz3y/barbara-romaniello-headshot.jpg?anchor=center&mode=crop&quality=70&width=1380&height=1100&rnd=133984791819830000" alt="Shannon">
+          </div>
+          <h3>Shannon</h3>
+          <p>Consectetuer eu nam. Saepe legendos vulputate eu quo, id mea comprehensam signifer.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="getintouch" class="contact">
+    <div class="container">
+      <h2 class="section-title">Say Hello</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" name="name" required>
+        <input type="email" placeholder="Your Email" name="email" required>
+        <input type="text" placeholder="Subject" name="subject" required>
+        <textarea placeholder="Your Message..." name="message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Coffee Shop • Made with ☕ in Hyderabad</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
